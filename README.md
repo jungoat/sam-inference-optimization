@@ -4,7 +4,7 @@ A Python benchmark for speeding up **Segment Anything (SAM ViT-L)** without retr
 
 **[View the Python benchmark](benchmark.py)** · [Follow the step-by-step notebook](sam_optimization.ipynb)
 
-Compare **FP32**, **encoder FP16**, and **FP16 + Triton** on the same image. The script reports median inference time and mask overlap with the ground truth (IoU).
+Compare **FP32**, **encoder FP16**, and **FP16 + Triton** on the same image. The script reports FP32 module timings, median inference time, and mask overlap with the ground truth (IoU).
 
 ## Run the Python benchmark
 
